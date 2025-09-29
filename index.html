@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>No aceptes galletas de extraños · Campaña escolar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+   <link rel="icon" href="iconos/galleta.png" type="image/png">
+  <style>
+    :root{
+      --ink:#0f172a; --muted:#475569;
+    }
+    body{font-family:'Poppins',system-ui,Segoe UI,Roboto,Helvetica,Arial; color:var(--ink); background:#f7fbff;}
+    .card{background:white; border-radius:1rem; box-shadow:0 10px 24px rgba(2,6,23,.08);}
+    .lead{color:var(--muted)}
+    .chip{display:inline-block;padding:.25rem .6rem;border-radius:999px;font-weight:700;font-size:.75rem;}
+    .icon{font-size:2rem; line-height:1;}
+    .grid-auto{display:grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap:1rem;}
+    html,body{scroll-behavior:smooth}
+  </style>
+</head>
+<body>
+
+  <!-- Barra superior de campaña (simple, sin lenguaje académico) -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="font-extrabold tracking-tight">🍪 Campaña Escolar</div>
+      <nav class="hidden md:flex gap-4 text-sm font-semibold">
+        <a href="#retos" class="hover:text-indigo-600">Retos</a>
+        <a href="#mensajes" class="hover:text-indigo-600">Mensajes</a>
+        <a href="#material" class="hover:text-indigo-600">Insignias</a>
+        <a href="#final" class="hover:text-indigo-600">Final</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Portada -->
+  <section class="border-b border-slate-200" style="background:linear-gradient(180deg,#e0f2fe 0%, #f5f3ff 100%);">
+    <div class="max-w-6xl mx-auto px-4 py-12 lg:py-16">
+      <div class="grid lg:grid-cols-2 gap-8 items-center">
+        <div>
+          <span class="chip bg-indigo-100 text-indigo-700">Escuela primaria</span>
+          <h1 class="mt-3 text-3xl md:text-5xl font-extrabold leading-tight">No aceptes galletas de extraños</h1>
+          <p class="lead mt-3 md:text-lg">En Internet no todas las “cookies” son dulces. Aprende a elegir las buenas, rechazar las que espían y ¡conviértete en Guardián Digital!</p>
+          <div class="mt-5 flex gap-3">
+            <a href="#retos" class="inline-block bg-indigo-600 text-white px-4 py-3 rounded-xl font-bold hover:bg-indigo-700">Quiero jugar</a>
+            <a href="#mensajes" class="inline-block bg-white border border-slate-300 px-4 py-3 rounded-xl font-bold hover:bg-slate-50">Quiero aprender</a>
+          </div>
+        </div>
+        <div class="card p-6">
+          <div class="grid-auto">
+            <div class="p-4 rounded-xl bg-white border border-indigo-100">
+              <div class="icon">🤖</div>
+              <p class="mt-2 font-semibold">Cookies buenas</p>
+              <p class="text-sm lead">Ayudan: idioma, sesión, preferencias.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-rose-100">
+              <div class="icon">👹</div>
+              <p class="mt-2 font-semibold">Cookies “monstruo”</p>
+              <p class="text-sm lead">Siguen y muestran anuncios. ¡Cuidado!</p>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-emerald-100">
+              <div class="icon">🦸</div>
+              <p class="mt-2 font-semibold">Tú decides</p>
+              <p class="text-sm lead">Pulsa “Configurar” y acepta solo lo necesario.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-white border border-amber-100">
+              <div class="icon">🛡️</div>
+              <p class="mt-2 font-semibold">Si dudas…</p>
+              <p class="text-sm lead">Pregunta a un adulto antes de aceptar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Los 3 Retos (acciones) -->
+  <section id="retos" class="py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">¡Acepta el desafío! 🎯</h2>
+      <p class="lead mt-2">Tres actividades divertidas para aprender jugando.</p>
+
+      <div class="grid-auto mt-6">
+        <!-- Reto 1 -->
+        <article class="card p-6 border border-indigo-100">
+          <div class="flex items-start gap-4">
+            <div class="icon">🎮</div>
+            <div>
+              <h3 class="font-bold text-xl">Reto 1 · Monstruos de Cookies</h3>
+              <p class="lead">Juego con 3 niveles para ser Campeón Anti‑Cookies:</p>
+              <ol class="list-decimal ml-6 lead">
+                <li>Elige: ¿cookie buena o “monstruo”?</li>
+                <li>Caza solo a los monstruos malos.</li>
+                <li>Gana el trofeo 🏆 ¡Eres Guardián Digital!</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+        <!-- Reto 2 -->
+        <article class="card p-6 border border-emerald-100">
+          <div class="flex items-start gap-4">
+            <div class="icon">🕵️</div>
+            <div>
+              <h3 class="font-bold text-xl">Reto 2 · Detective de Contraseñas</h3>
+              <p class="lead">Clasifica contraseñas en <strong>seguras</strong> o <strong>débiles</strong> y consigue tu <em>Insignia de Detective Digital</em>.</p>
+              <ul class="list-disc ml-6 lead">
+                <li>No uses “1234” ni tu nombre.</li>
+                <li>Mejor mezcla letras, números y símbolos.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <!-- Reto 3 -->
+        <article class="card p-6 border border-amber-100">
+          <div class="flex items-start gap-4">
+            <div class="icon">🚦</div>
+            <div>
+              <h3 class="font-bold text-xl">Reto 3 · Semáforo de Cookies</h3>
+              <p class="lead">Cuando veas un aviso de cookies:</p>
+              <ul class="list-disc ml-6 lead">
+                <li>🟢 Acepta si son necesarias.</li>
+                <li>🟡 Pide ayuda si dudas.</li>
+                <li>🔴 Rechaza las que te siguen por todos lados.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mensajes clave (frases/slogans) -->
+  <section id="mensajes" class="py-12 bg-white/60 border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Mensajes que se pegan 😎</h2>
+      <div class="grid-auto mt-6">
+        <div class="card p-6 border border-indigo-100">
+          <p class="text-xl font-extrabold">“En Internet, no todas las galletas son dulces.”</p>
+          <p class="lead">Piensa antes de aceptar. Si no sabes, pregunta.</p>
+        </div>
+        <div class="card p-6 border border-emerald-100">
+          <p class="text-xl font-extrabold">“Pulsa Configurar y elige solo lo necesario.”</p>
+          <p class="lead">No hace falta comerse todas las galletas.</p>
+        </div>
+        <div class="card p-6 border border-amber-100">
+          <p class="text-xl font-extrabold">“Un clic menos, un monstruito menos.”</p>
+          <p class="lead">Evita las cookies que te persiguen.</p>
+        </div>
+        <div class="card p-6 border border-violet-100">
+          <p class="text-xl font-extrabold">“Sé Guardián Digital.”</p>
+          <p class="lead">Protege tus datos como un superhéroe 🦸.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insignias / Trofeos / Pósters -->
+  <section id="material" class="py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-2xl md:text-3xl font-extrabold">Insignias y trofeos 🏅</h2>
+      <p class="lead mt-2">Recompensas para motivarte y recordar lo aprendido.</p>
+      <div class="grid-auto mt-6">
+        <div class="card p-6 border border-indigo-100 text-center">
+          <div class="text-5xl">🏆</div>
+          <p class="font-bold mt-2">Trofeo Anti‑Cookies Malas</p>
+          <p class="lead text-sm">Para quienes superan los 3 niveles.</p>
+        </div>
+        <div class="card p-6 border border-emerald-100 text-center">
+          <div class="text-5xl">🔎</div>
+          <p class="font-bold mt-2">Insignia Detective Digital</p>
+          <p class="lead text-sm">Por clasificar contraseñas como un pro.</p>
+        </div>
+        <div class="card p-6 border border-amber-100 text-center">
+          <div class="text-5xl">🛡️</div>
+          <p class="font-bold mt-2">Guardián Digital</p>
+          <p class="lead text-sm">Por pedir ayuda y elegir bien.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cierre -->
+  <section id="final" class="py-12 bg-white/60 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="card p-8 text-center border border-violet-100">
+        <h2 class="text-2xl md:text-3xl font-extrabold">Mensaje final</h2>
+        <p class="lead mt-2 md:text-lg">No aceptes todas las galletas. Elige, pregunta y protege tu mundo digital. ¡Tú eres el héroe! 🦸</p>
+        <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+          <a href="#retos" class="inline-block bg-indigo-600 text-white px-4 py-3 rounded-xl font-bold hover:bg-indigo-700">Volver a los Retos</a>
+          <a href="#mensajes" class="inline-block bg-white border border-slate-300 px-4 py-3 rounded-xl font-bold hover:bg-slate-50">Ver mensajes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 text-center text-sm text-slate-500">Campaña para uso en aula · Diseño flat</footer>
+</body>
+</html>
